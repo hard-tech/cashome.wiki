@@ -12,7 +12,7 @@ Cashome est une application web moderne conçue pour révolutionner la gestion f
 
 ## Technologies Utilisées
 
-- **Frontend** : Next.js 13 avec App Router, React, TypeScript
+- **Frontend** : Next.js 15 avec App Router, React, TypeScript
 - **Styling** : Tailwind CSS, NextUI pour des composants élégants et responsifs
 - **Backend** : API Routes de Next.js, Prisma ORM
 - **Base de Données** : SQLite (développement), PostgreSQL (production)
