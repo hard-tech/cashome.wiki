@@ -1,5 +1,3 @@
-# Cashome - Gestion Financière Familiale Innovante
-
 Cashome est une application web moderne conçue pour révolutionner la gestion financière au sein des foyers. Notre plateforme offre une solution complète et intuitive permettant aux familles de gérer leurs finances de manière collaborative et ludique.
 
 ## Caractéristiques Principales
@@ -35,7 +33,3 @@ Nous accueillons favorablement les contributions de la communauté ! Si vous sou
 ## Licence
 
 Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
-
----
-
-Rejoignez-nous dans notre mission de rendre la gestion financière familiale plus accessible, éducative et amusante avec Cashome !
